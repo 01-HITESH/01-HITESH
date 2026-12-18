@@ -1,2 +1,3 @@
-<p align="center"><img src="./assets/profile.svg" alt="Hitesh M, Full Stack Developer, UI/UX and AI Agent Builder, open to opportunities. I design and build responsive, scalable web applications and add intelligent automation through AI agents. Featured project: AI Agent Builder, a visual builder with a React Flow canvas, LangGraph orchestration, custom tools and live streaming chat. Stack: React 19, Next.js 16, TypeScript, Tailwind CSS, Node.js, FastAPI, Django, PostgreSQL, MongoDB, LangGraph, LangChain, OpenAI API, Figma, Docker." width="100%" /></p>
+<p align="center"><img src="./assets/Profile.svg" alt="Hitesh M Profile" width="100%" />
+</p>
 <p align="center"><a href="mailto:05hitesh.m@gmail.com"><img src="https://img.shields.io/badge/Email-05hitesh.m%40gmail.com-0d1030?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hitesh" /></a></p>
